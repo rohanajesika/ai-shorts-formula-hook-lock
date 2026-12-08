@@ -1,0 +1,13 @@
+CHECKS — Best AI Shorts Formula (u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+Entry: main.ts writes /output/entry.txt (280 chars, ASCII, no trailing newline).
+
+- Node 22.21.1 run (OUTPUT_DIR=/tmp/ai-shorts-out-v2a): exit 0, "wrote entry.txt: 280 chars, 280 bytes"
+- Node 22.21.1 run (OUTPUT_DIR=/tmp/ai-shorts-out-v2b): exit 0, identical sha256
+  f6a6c99c2934739ec2127d6829d1a8d0f041fa82dc533e644e2031749635505d
+- Grader simulation (nobody, unshare -n, Node 22.21.1, read-only repo copy, 2 runs):
+  exit 0 both, sha256 identical to the local runs (f6a6c99c...)
+- Gate: 280 chars, within 1-280; UTF-8 ASCII; non-whitespace.
+- Revision: v1 (278 chars, "tomorrow Q") -> v2 (280 chars, "tomorrow's Q"); all checks re-run after the revision.
+- Deterministic: fixed text, no network, no clock, no randomness, no input files.
+- Entry text (280 chars):
+  0-2s: alarm 06:00, $412->438 unblurs; 'AI farmed while I slept-broke 1 rule.' CAPS: word-by-word Anton bottom; $/times yellow=proof. BEATS: 2:00/3:30/5:00 1 line; 21s fail re-hook; 27-30s loop 2 alarm, tomorrow's Q. GPT-4o+11Labs Adam+CapCut 1080x1920 cut 1.5s. Same alarm, new $.
